@@ -1,7 +1,5 @@
 // Data Types
-package com.accenture.day2;
-
-public class DataTypes implements Greeter{
+public class DataTypes {
 
     /*
         Types of variable declarations
@@ -81,13 +79,11 @@ public class DataTypes implements Greeter{
     }
 }
 
-// Greeter
-package com.accenture.day2;
+//Greeter
+// package com.accenture.day2;
 
-public interface Greeter {
-    public void greet(String name);
-}
- 
+// public interface Greeter {
+//     public void greet(String name);
+// }
 
-package com.accenture.day2;
 
